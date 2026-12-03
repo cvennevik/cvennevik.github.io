@@ -4,6 +4,125 @@
       "name": "Feeds",
       "feeds": [
         {
+          "title": "Jim Nielsen’s Blog",
+          "feedUrl": "https://blog.jim-nielsen.com/feed.xml",
+          "items": [
+            {
+              "title": "A(I)rt-Directed Blog Posts",
+              "date": "2026-12-02",
+              "link": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/"
+            },
+            {
+              "title": "Little Blog Updates",
+              "date": "2026-11-30",
+              "link": "https://blog.jim-nielsen.com/2026/lil-blog-updates/"
+            },
+            {
+              "title": "Have You Tried Using Your Agent?",
+              "date": "2026-11-25",
+              "link": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/"
+            },
+            {
+              "title": "Am I A Design Engineer?",
+              "date": "2026-11-23",
+              "link": "https://blog.jim-nielsen.com/2026/am-i-a-design-engineer/"
+            },
+            {
+              "title": "Email Dumpster Diving",
+              "date": "2026-11-18",
+              "link": "https://blog.jim-nielsen.com/2026/email-dumpster-diving/"
+            }
+          ]
+        },
+        {
+          "title": "Eric Bailey",
+          "feedUrl": "https://ericwbailey.website/feed/feed.xml",
+          "items": [
+            {
+              "title": "User preferences, exclusion, and understanding what you’re deciding",
+              "date": "2026-12-02",
+              "link": "https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/"
+            },
+            {
+              "title": "The Accessibility Compat Data project has a homepage now, and you should support the project",
+              "date": "2026-10-20",
+              "link": "https://ericwbailey.website/published/the-accessibility-compat-data-project-has-a-homepage-now-and-you-should-support-the-project/"
+            },
+            {
+              "title": "GitHub repository landing pages now show an accessibility tab, if provided",
+              "date": "2026-10-01",
+              "link": "https://ericwbailey.website/published/github-repository-landing-pages-now-show-an-accessibility-tab-if-provided/"
+            },
+            {
+              "title": "CSS-Tricks could be a co-op",
+              "date": "2026-09-18",
+              "link": "https://ericwbailey.website/published/css-tricks-could-be-a-co-op/"
+            },
+            {
+              "title": "A proposal for new Netflix content rating icons",
+              "date": "2026-08-25",
+              "link": "https://ericwbailey.website/published/a-proposal-for-new-netflix-content-rating-icons/"
+            }
+          ]
+        },
+        {
+          "title": "dbushell.com (notes)",
+          "feedUrl": "https://dbushell.com/notes/rss.xml",
+          "items": [
+            {
+              "date": "2026-12-02",
+              "link": "https://dbushell.com/notes/2026-12-02T07:55Z/"
+            },
+            {
+              "date": "2026-12-01",
+              "link": "https://dbushell.com/notes/2026-12-01T06:01Z/"
+            },
+            {
+              "date": "2026-11-28",
+              "link": "https://dbushell.com/notes/2026-11-28T05:26Z/"
+            },
+            {
+              "date": "2026-11-25",
+              "link": "https://dbushell.com/notes/2026-11-25T17:45Z/"
+            },
+            {
+              "date": "2026-11-24",
+              "link": "https://dbushell.com/notes/2026-11-24T09:20Z/"
+            }
+          ]
+        },
+        {
+          "title": "Untested · Rafał Pastuszak",
+          "feedUrl": "https://untested.sonnet.io/feed.xml",
+          "items": [
+            {
+              "title": "Wait, what the fuck, restate!",
+              "date": "2026-12-02",
+              "link": "https://untested.sonnet.io/notes/wait-what-the-fuck-restate/"
+            },
+            {
+              "title": "Let me Give You Worms",
+              "date": "2026-11-25",
+              "link": "https://untested.sonnet.io/notes/let-me-give-you-worms/"
+            },
+            {
+              "title": "DISOBEY",
+              "date": "2025-09-23",
+              "link": "https://untested.sonnet.io/notes/disobey/"
+            },
+            {
+              "title": "Ensō Themes – Accessible, Vampiric, Cozy",
+              "date": "2025-09-12",
+              "link": "https://untested.sonnet.io/notes/enso-themes-accessible-vampiric-cozy/"
+            },
+            {
+              "title": "433 - How to Make a Font that Says Nothing",
+              "date": "2025-07-22",
+              "link": "https://untested.sonnet.io/notes/433-how-to-make-a-font-that-says-nothing/"
+            }
+          ]
+        },
+        {
           "title": "Adrian Roselli",
           "feedUrl": "https://adrianroselli.com/feed",
           "items": [
@@ -31,6 +150,68 @@
               "title": "Support for `headers` Attribute",
               "date": "2026-09-08",
               "link": "https://adrianroselli.com/2026/09/support-for-headers-attribute.html"
+            }
+          ]
+        },
+        {
+          "title": "macwright.com",
+          "feedUrl": "https://macwright.com/rss.xml",
+          "items": [
+            {
+              "title": "Recently",
+              "date": "2026-12-01",
+              "link": "https://macwright.com/2026/12/01/recently.html"
+            },
+            {
+              "title": "Cycling Vermont",
+              "date": "2026-11-01",
+              "link": "https://macwright.com/2026/11/01/cycling-vermont.html"
+            },
+            {
+              "title": "Recently",
+              "date": "2026-10-01",
+              "link": "https://macwright.com/2026/10/01/recently.html"
+            },
+            {
+              "title": "Recently",
+              "date": "2026-09-01",
+              "link": "https://macwright.com/2026/09/01/recently.html"
+            },
+            {
+              "title": "Placemark is now fully open source",
+              "date": "2026-08-25",
+              "link": "https://macwright.com/2026/08/25/placemark-fully-open-source.html"
+            }
+          ]
+        },
+        {
+          "title": "Simpler Machines",
+          "feedUrl": "https://www.simplermachines.com/rss/",
+          "items": [
+            {
+              "title": "Mere Being - 037 - November - gravy, marmite, GTA 6",
+              "date": "2026-12-01",
+              "link": "https://www.simplermachines.com/mere-being-037-november-gravy-marmite-gta-6/"
+            },
+            {
+              "title": "[NMD EXQ] Farewell, & Thanks",
+              "date": "2026-11-20",
+              "link": "https://www.simplermachines.com/nmd-exq-farewell-thanks/"
+            },
+            {
+              "title": "[NMD EXQ 60/60] The view of San Francisco from Oakland",
+              "date": "2026-11-20",
+              "link": "https://www.simplermachines.com/nmd-exq-60-60-the-view-of-san-francisco-from-oakland/"
+            },
+            {
+              "title": "How to Shop at Costco as a Household of Two Adults",
+              "date": "2026-11-19",
+              "link": "https://www.simplermachines.com/how-to-shop-at-costco-as-a-household-of-two-adults/"
+            },
+            {
+              "title": "[NMD EXQ 59/60] Stripey stripey stripey",
+              "date": "2026-11-19",
+              "link": "https://www.simplermachines.com/nmd-exq-59-60-stripey-stripey-stripey/"
             }
           ]
         },
@@ -66,32 +247,6 @@
           ]
         },
         {
-          "title": "dbushell.com (notes)",
-          "feedUrl": "https://dbushell.com/notes/rss.xml",
-          "items": [
-            {
-              "date": "2026-12-01",
-              "link": "https://dbushell.com/notes/2026-12-01T06:01Z/"
-            },
-            {
-              "date": "2026-11-28",
-              "link": "https://dbushell.com/notes/2026-11-28T05:26Z/"
-            },
-            {
-              "date": "2026-11-25",
-              "link": "https://dbushell.com/notes/2026-11-25T17:45Z/"
-            },
-            {
-              "date": "2026-11-24",
-              "link": "https://dbushell.com/notes/2026-11-24T09:20Z/"
-            },
-            {
-              "date": "2026-11-23",
-              "link": "https://dbushell.com/notes/2026-11-23T06:52Z/"
-            }
-          ]
-        },
-        {
           "title": "dbushell.com (blog)",
           "feedUrl": "https://dbushell.com/rss.xml",
           "items": [
@@ -119,37 +274,6 @@
               "title": "Visited links are purple",
               "date": "2026-11-16",
               "link": "https://dbushell.com/2026/11/16/visited-links/"
-            }
-          ]
-        },
-        {
-          "title": "Jim Nielsen’s Blog",
-          "feedUrl": "https://blog.jim-nielsen.com/feed.xml",
-          "items": [
-            {
-              "title": "Little Blog Updates",
-              "date": "2026-11-30",
-              "link": "https://blog.jim-nielsen.com/2026/lil-blog-updates/"
-            },
-            {
-              "title": "Have You Tried Using Your Agent?",
-              "date": "2026-11-25",
-              "link": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/"
-            },
-            {
-              "title": "Am I A Design Engineer?",
-              "date": "2026-11-23",
-              "link": "https://blog.jim-nielsen.com/2026/am-i-a-design-engineer/"
-            },
-            {
-              "title": "Email Dumpster Diving",
-              "date": "2026-11-18",
-              "link": "https://blog.jim-nielsen.com/2026/email-dumpster-diving/"
-            },
-            {
-              "title": "Making a Website in 2026",
-              "date": "2026-11-10",
-              "link": "https://blog.jim-nielsen.com/2026/making-websites-in-2026/"
             }
           ]
         },
@@ -495,37 +619,6 @@
           ]
         },
         {
-          "title": "Untested · Rafał Pastuszak",
-          "feedUrl": "https://untested.sonnet.io/feed.xml",
-          "items": [
-            {
-              "title": "Let me Give You Worms",
-              "date": "2026-11-25",
-              "link": "https://untested.sonnet.io/notes/let-me-give-you-worms/"
-            },
-            {
-              "title": "DISOBEY",
-              "date": "2025-09-23",
-              "link": "https://untested.sonnet.io/notes/disobey/"
-            },
-            {
-              "title": "Ensō Themes – Accessible, Vampiric, Cozy",
-              "date": "2025-09-12",
-              "link": "https://untested.sonnet.io/notes/enso-themes-accessible-vampiric-cozy/"
-            },
-            {
-              "title": "433 - How to Make a Font that Says Nothing",
-              "date": "2025-07-22",
-              "link": "https://untested.sonnet.io/notes/433-how-to-make-a-font-that-says-nothing/"
-            },
-            {
-              "title": "How People Use Ensō",
-              "date": "2025-07-04",
-              "link": "https://untested.sonnet.io/notes/how-people-use-enso/"
-            }
-          ]
-        },
-        {
           "title": "James Shore",
           "feedUrl": "https://www.jamesshore.com/v2/feed",
           "items": [
@@ -646,37 +739,6 @@
               "title": "📷 Hanging out with some pigeons",
               "date": "2026-10-25",
               "link": "https://moonbase.lgbt/blog/hanging-out-with-some-pigeons/"
-            }
-          ]
-        },
-        {
-          "title": "Simpler Machines",
-          "feedUrl": "https://www.simplermachines.com/rss/",
-          "items": [
-            {
-              "title": "[NMD EXQ] Farewell, & Thanks",
-              "date": "2026-11-20",
-              "link": "https://www.simplermachines.com/nmd-exq-farewell-thanks/"
-            },
-            {
-              "title": "[NMD EXQ 60/60] The view of San Francisco from Oakland",
-              "date": "2026-11-20",
-              "link": "https://www.simplermachines.com/nmd-exq-60-60-the-view-of-san-francisco-from-oakland/"
-            },
-            {
-              "title": "How to Shop at Costco as a Household of Two Adults",
-              "date": "2026-11-19",
-              "link": "https://www.simplermachines.com/how-to-shop-at-costco-as-a-household-of-two-adults/"
-            },
-            {
-              "title": "[NMD EXQ 59/60] Stripey stripey stripey",
-              "date": "2026-11-19",
-              "link": "https://www.simplermachines.com/nmd-exq-59-60-stripey-stripey-stripey/"
-            },
-            {
-              "title": "[NMD EXQ 58/60] Cooking outside",
-              "date": "2026-11-18",
-              "link": "https://www.simplermachines.com/nmd-exq-58-60-cooking-outside/"
             }
           ]
         },
@@ -991,37 +1053,6 @@
           ]
         },
         {
-          "title": "macwright.com",
-          "feedUrl": "https://macwright.com/rss.xml",
-          "items": [
-            {
-              "title": "Cycling Vermont",
-              "date": "2026-11-01",
-              "link": "https://macwright.com/2026/11/01/cycling-vermont.html"
-            },
-            {
-              "title": "Recently",
-              "date": "2026-10-01",
-              "link": "https://macwright.com/2026/10/01/recently.html"
-            },
-            {
-              "title": "Recently",
-              "date": "2026-09-01",
-              "link": "https://macwright.com/2026/09/01/recently.html"
-            },
-            {
-              "title": "Placemark is now fully open source",
-              "date": "2026-08-25",
-              "link": "https://macwright.com/2026/08/25/placemark-fully-open-source.html"
-            },
-            {
-              "title": "Technology optimism hour",
-              "date": "2026-08-14",
-              "link": "https://macwright.com/2026/08/14/optimism-hour.html"
-            }
-          ]
-        },
-        {
           "title": "fLaMEd fury",
           "feedUrl": "https://flamedfury.com/feed.xml",
           "items": [
@@ -1049,37 +1080,6 @@
               "title": "What a time to be alive",
               "date": "2026-09-18",
               "link": "https://flamedfury.com/posts/what-a-time-to-be-alive/"
-            }
-          ]
-        },
-        {
-          "title": "Eric Bailey",
-          "feedUrl": "https://ericwbailey.website/feed/feed.xml",
-          "items": [
-            {
-              "title": "The Accessibility Compat Data project has a homepage now, and you should support the project",
-              "date": "2026-10-20",
-              "link": "https://ericwbailey.website/published/the-accessibility-compat-data-project-has-a-homepage-now-and-you-should-support-the-project/"
-            },
-            {
-              "title": "GitHub repository landing pages now show an accessibility tab, if provided",
-              "date": "2026-10-01",
-              "link": "https://ericwbailey.website/published/github-repository-landing-pages-now-show-an-accessibility-tab-if-provided/"
-            },
-            {
-              "title": "CSS-Tricks could be a co-op",
-              "date": "2026-09-18",
-              "link": "https://ericwbailey.website/published/css-tricks-could-be-a-co-op/"
-            },
-            {
-              "title": "A proposal for new Netflix content rating icons",
-              "date": "2026-08-25",
-              "link": "https://ericwbailey.website/published/a-proposal-for-new-netflix-content-rating-icons/"
-            },
-            {
-              "title": "Here’s yet another metaphor about tech debt",
-              "date": "2026-08-04",
-              "link": "https://ericwbailey.website/published/heres-yet-another-metaphor-about-tech-debt/"
             }
           ]
         },
@@ -2435,13 +2435,13 @@
       ]
     }
   ],
-  "fetchDate": "2026-12-01T20:23:08.879Z",
+  "fetchDate": "2026-12-03T01:34:00.060Z",
   "errors": [
     "https://cutlefish.substack.com/feed",
     "https://2ality.com/feeds/posts.atom",
     "https://angryweasel.substack.com/feed",
     "https://mikegrindle.com/feed.xml",
-    "https://fynn.be/feed.xml",
-    "https://anniemueller.com/posts_feed"
+    "https://anniemueller.com/posts_feed",
+    "https://fynn.be/feed.xml"
   ]
 }

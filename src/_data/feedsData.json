@@ -4,6 +4,94 @@
       "name": "Feeds",
       "feeds": [
         {
+          "title": "Kyle Shevlin's Blog RSS Feed",
+          "feedUrl": "https://kyleshevlin.com/rss.xml",
+          "items": [
+            {
+              "title": "Delaying the Inevitable?",
+              "date": "2026-12-03",
+              "link": "https://kyleshevlin.com/delaying-the-inevitable/"
+            },
+            {
+              "title": "&ldquo;Help&rdquo; Doesn't Mean What it Meant",
+              "date": "2026-06-05",
+              "link": "https://kyleshevlin.com/help-doesnt-mean-what-it-meant/"
+            },
+            {
+              "title": "<code>AsyncData</code>",
+              "date": "2026-01-11",
+              "link": "https://kyleshevlin.com/async-data/"
+            },
+            {
+              "title": "Nothing is Something",
+              "date": "2025-12-20",
+              "link": "https://kyleshevlin.com/nothing-is-something/"
+            },
+            {
+              "title": "<code>data</code> Attributes for Testing",
+              "date": "2025-11-21",
+              "link": "https://kyleshevlin.com/data-attributes-for-testing/"
+            }
+          ]
+        },
+        {
+          "title": "Fernando Borretti",
+          "feedUrl": "https://borretti.me/feed.xml",
+          "items": [
+            {
+              "title": "The LessWrong House Style",
+              "date": "2026-12-03",
+              "link": "https://borretti.me/article/the-lesswrong-house-style"
+            },
+            {
+              "title": "Notes on Alignment",
+              "date": "2026-11-30",
+              "link": "https://borretti.me/article/notes-on-alignment"
+            },
+            {
+              "title": "Re: Riemann",
+              "date": "2026-11-20",
+              "link": "https://borretti.me/article/re-riemann"
+            },
+            {
+              "title": "ASI as a Black Box",
+              "date": "2026-11-15",
+              "link": "https://borretti.me/article/asi-as-a-black-box"
+            },
+            {
+              "title": "Taking AI Seriously",
+              "date": "2026-11-14",
+              "link": "https://borretti.me/article/taking-ai-seriously"
+            }
+          ]
+        },
+        {
+          "title": "dbushell.com (notes)",
+          "feedUrl": "https://dbushell.com/notes/rss.xml",
+          "items": [
+            {
+              "date": "2026-12-03",
+              "link": "https://dbushell.com/notes/2026-12-03T06:42Z/"
+            },
+            {
+              "date": "2026-12-02",
+              "link": "https://dbushell.com/notes/2026-12-02T07:55Z/"
+            },
+            {
+              "date": "2026-12-01",
+              "link": "https://dbushell.com/notes/2026-12-01T06:01Z/"
+            },
+            {
+              "date": "2026-11-28",
+              "link": "https://dbushell.com/notes/2026-11-28T05:26Z/"
+            },
+            {
+              "date": "2026-11-25",
+              "link": "https://dbushell.com/notes/2026-11-25T17:45Z/"
+            }
+          ]
+        },
+        {
           "title": "Jim Nielsen’s Blog",
           "feedUrl": "https://blog.jim-nielsen.com/feed.xml",
           "items": [
@@ -62,32 +150,6 @@
               "title": "A proposal for new Netflix content rating icons",
               "date": "2026-08-25",
               "link": "https://ericwbailey.website/published/a-proposal-for-new-netflix-content-rating-icons/"
-            }
-          ]
-        },
-        {
-          "title": "dbushell.com (notes)",
-          "feedUrl": "https://dbushell.com/notes/rss.xml",
-          "items": [
-            {
-              "date": "2026-12-02",
-              "link": "https://dbushell.com/notes/2026-12-02T07:55Z/"
-            },
-            {
-              "date": "2026-12-01",
-              "link": "https://dbushell.com/notes/2026-12-01T06:01Z/"
-            },
-            {
-              "date": "2026-11-28",
-              "link": "https://dbushell.com/notes/2026-11-28T05:26Z/"
-            },
-            {
-              "date": "2026-11-25",
-              "link": "https://dbushell.com/notes/2026-11-25T17:45Z/"
-            },
-            {
-              "date": "2026-11-24",
-              "link": "https://dbushell.com/notes/2026-11-24T09:20Z/"
             }
           ]
         },
@@ -305,37 +367,6 @@
               "title": "Strands Decider: Why Not an Encoder?",
               "date": "2026-10-04",
               "link": "http://brooker.co.za/blog/2026/10/04/encoders.html"
-            }
-          ]
-        },
-        {
-          "title": "Fernando Borretti",
-          "feedUrl": "https://borretti.me/feed.xml",
-          "items": [
-            {
-              "title": "Notes on Alignment",
-              "date": "2026-11-30",
-              "link": "https://borretti.me/article/notes-on-alignment"
-            },
-            {
-              "title": "Re: Riemann",
-              "date": "2026-11-20",
-              "link": "https://borretti.me/article/re-riemann"
-            },
-            {
-              "title": "ASI as a Black Box",
-              "date": "2026-11-15",
-              "link": "https://borretti.me/article/asi-as-a-black-box"
-            },
-            {
-              "title": "Taking AI Seriously",
-              "date": "2026-11-14",
-              "link": "https://borretti.me/article/taking-ai-seriously"
-            },
-            {
-              "title": "Possible Futures",
-              "date": "2026-11-11",
-              "link": "https://borretti.me/article/possible-futures"
             }
           ]
         },
@@ -1642,37 +1673,6 @@
           ]
         },
         {
-          "title": "Kyle Shevlin's Blog RSS Feed",
-          "feedUrl": "https://kyleshevlin.com/rss.xml",
-          "items": [
-            {
-              "title": "&ldquo;Help&rdquo; Doesn't Mean What it Meant",
-              "date": "2026-06-05",
-              "link": "https://kyleshevlin.com/help-doesnt-mean-what-it-meant/"
-            },
-            {
-              "title": "<code>AsyncData</code>",
-              "date": "2026-01-11",
-              "link": "https://kyleshevlin.com/async-data/"
-            },
-            {
-              "title": "Nothing is Something",
-              "date": "2025-12-20",
-              "link": "https://kyleshevlin.com/nothing-is-something/"
-            },
-            {
-              "title": "<code>data</code> Attributes for Testing",
-              "date": "2025-11-21",
-              "link": "https://kyleshevlin.com/data-attributes-for-testing/"
-            },
-            {
-              "title": "Prefer Gaps To Margins",
-              "date": "2025-06-23",
-              "link": "https://kyleshevlin.com/prefer-gaps-to-margins/"
-            }
-          ]
-        },
-        {
           "title": "jakelazaroff.com",
           "feedUrl": "https://jakelazaroff.com/rss.xml",
           "items": [
@@ -2435,7 +2435,7 @@
       ]
     }
   ],
-  "fetchDate": "2026-12-03T01:34:00.060Z",
+  "fetchDate": "2026-12-04T03:52:59.431Z",
   "errors": [
     "https://cutlefish.substack.com/feed",
     "https://2ality.com/feeds/posts.atom",

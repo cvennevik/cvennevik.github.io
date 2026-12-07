@@ -4,9 +4,44 @@
       "name": "Feeds",
       "feeds": [
         {
+          "title": "HeydonWorks",
+          "feedUrl": "https://heydonworks.com/feed.xml",
+          "items": [
+            {
+              "title": "The command element",
+              "date": "2026-12-07",
+              "link": "https://heydonworks.com/article/the-command-element/"
+            },
+            {
+              "title": "Hybrid Props For Custom Elements",
+              "date": "2026-11-25",
+              "link": "https://heydonworks.com/article/hybrid-props-for-custom-elements/"
+            },
+            {
+              "title": "I am not a developer or an accessibility specialist. Hire me?",
+              "date": "2026-11-05",
+              "link": "https://heydonworks.com/article/i-am-not-an-accessibility-specialist-hire-me/"
+            },
+            {
+              "title": "The AI Artist Paradox",
+              "date": "2026-09-27",
+              "link": "https://heydonworks.com/article/the-ai-art-paradox/"
+            },
+            {
+              "title": "Leveraging The Super Keyword In Custom Elements",
+              "date": "2025-12-30",
+              "link": "https://heydonworks.com/article/leveraging-the-super-keyword-in-custom-elements/"
+            }
+          ]
+        },
+        {
           "title": "dbushell.com (notes)",
           "feedUrl": "https://dbushell.com/notes/rss.xml",
           "items": [
+            {
+              "date": "2026-12-07",
+              "link": "https://dbushell.com/notes/2026-12-07T07:57Z/"
+            },
             {
               "date": "2026-12-06",
               "link": "https://dbushell.com/notes/2026-12-06T09:46Z/"
@@ -22,10 +57,130 @@
             {
               "date": "2026-12-03",
               "link": "https://dbushell.com/notes/2026-12-03T06:42Z/"
+            }
+          ]
+        },
+        {
+          "title": "Jessitron",
+          "feedUrl": "https://jessitron.com/feed/",
+          "items": [
+            {
+              "title": "Verselbständigung: acceleration standing itself up",
+              "date": "2026-12-06",
+              "link": "https://jessitron.com/2026/12/06/verselbstandigung-acceleration-standing-itself-up/"
             },
             {
+              "title": "Sovereignty: a glass of wine, not to escape",
+              "date": "2026-12-05",
+              "link": "https://jessitron.com/2026/12/05/sovereignty-a-glass-of-wine-not-to-escape/"
+            },
+            {
+              "title": "Habits, routines, and rituals help us be flexible",
+              "date": "2026-12-04",
+              "link": "https://jessitron.com/2026/12/04/habits-routines-and-rituals-help-us-be-flexible/"
+            },
+            {
+              "title": "We are more than our productivity",
+              "date": "2026-12-03",
+              "link": "https://jessitron.com/2026/12/03/we-are-more-than-our-productivity/"
+            },
+            {
+              "title": "Verum factum, and the 10,000-line program",
               "date": "2026-12-02",
-              "link": "https://dbushell.com/notes/2026-12-02T07:55Z/"
+              "link": "https://jessitron.com/2026/12/02/verum-factum-and-the-10000-line-program/"
+            }
+          ]
+        },
+        {
+          "title": "Scattered Thoughts",
+          "feedUrl": "https://www.scattered-thoughts.net/atom.xml",
+          "items": [
+            {
+              "title": "A better description of lsm trees",
+              "date": "2026-12-06",
+              "link": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/"
+            },
+            {
+              "title": "0061: i'm not a cat, artificial adventures, synthetic sagas, anthropic, sponsors",
+              "date": "2026-09-20",
+              "link": "https://www.scattered-thoughts.net/log/0061/"
+            },
+            {
+              "title": "Synthetic sagas",
+              "date": "2026-09-20",
+              "link": "https://www.scattered-thoughts.net/writing/synthetic-sagas/"
+            },
+            {
+              "title": "Artificial adventures",
+              "date": "2026-07-01",
+              "link": "https://www.scattered-thoughts.net/writing/artificial-adventures/"
+            },
+            {
+              "title": "I'm not a cat",
+              "date": "2026-06-24",
+              "link": "https://www.scattered-thoughts.net/writing/im-not-a-cat/"
+            }
+          ]
+        },
+        {
+          "title": "Fernando Borretti",
+          "feedUrl": "https://borretti.me/feed.xml",
+          "items": [
+            {
+              "title": "Born Against",
+              "date": "2026-12-06",
+              "link": "https://borretti.me/article/born-against"
+            },
+            {
+              "title": "The LessWrong House Style",
+              "date": "2026-12-03",
+              "link": "https://borretti.me/article/the-lesswrong-house-style"
+            },
+            {
+              "title": "Notes on Alignment",
+              "date": "2026-11-30",
+              "link": "https://borretti.me/article/notes-on-alignment"
+            },
+            {
+              "title": "Re: Riemann",
+              "date": "2026-11-20",
+              "link": "https://borretti.me/article/re-riemann"
+            },
+            {
+              "title": "ASI as a Black Box",
+              "date": "2026-11-15",
+              "link": "https://borretti.me/article/asi-as-a-black-box"
+            }
+          ]
+        },
+        {
+          "title": "Luna’s Blog",
+          "feedUrl": "https://moonbase.lgbt/blog/atom.xml",
+          "items": [
+            {
+              "title": "📷 Autumn days",
+              "date": "2026-12-06",
+              "link": "https://moonbase.lgbt/blog/autumn-days/"
+            },
+            {
+              "title": "📷 Missed the memo",
+              "date": "2026-11-21",
+              "link": "https://moonbase.lgbt/blog/missed-the-memo/"
+            },
+            {
+              "title": "📷 Some macro photos of my grandfather’s camera",
+              "date": "2026-11-20",
+              "link": "https://moonbase.lgbt/blog/macro-photos-of-grandfathers-camera/"
+            },
+            {
+              "title": "📷 Yellow",
+              "date": "2026-11-19",
+              "link": "https://moonbase.lgbt/blog/yellow/"
+            },
+            {
+              "title": "📷 Duck (noun, verb)",
+              "date": "2026-11-16",
+              "link": "https://moonbase.lgbt/blog/duck-noun-verb/"
             }
           ]
         },
@@ -150,37 +305,6 @@
               "title": "<code>data</code> Attributes for Testing",
               "date": "2025-11-21",
               "link": "https://kyleshevlin.com/data-attributes-for-testing/"
-            }
-          ]
-        },
-        {
-          "title": "Fernando Borretti",
-          "feedUrl": "https://borretti.me/feed.xml",
-          "items": [
-            {
-              "title": "The LessWrong House Style",
-              "date": "2026-12-03",
-              "link": "https://borretti.me/article/the-lesswrong-house-style"
-            },
-            {
-              "title": "Notes on Alignment",
-              "date": "2026-11-30",
-              "link": "https://borretti.me/article/notes-on-alignment"
-            },
-            {
-              "title": "Re: Riemann",
-              "date": "2026-11-20",
-              "link": "https://borretti.me/article/re-riemann"
-            },
-            {
-              "title": "ASI as a Black Box",
-              "date": "2026-11-15",
-              "link": "https://borretti.me/article/asi-as-a-black-box"
-            },
-            {
-              "title": "Taking AI Seriously",
-              "date": "2026-11-14",
-              "link": "https://borretti.me/article/taking-ai-seriously"
             }
           ]
         },
@@ -526,37 +650,6 @@
           ]
         },
         {
-          "title": "HeydonWorks",
-          "feedUrl": "https://heydonworks.com/feed.xml",
-          "items": [
-            {
-              "title": "Hybrid Props For Custom Elements",
-              "date": "2026-11-25",
-              "link": "https://heydonworks.com/article/hybrid-props-for-custom-elements/"
-            },
-            {
-              "title": "I am not a developer or an accessibility specialist. Hire me?",
-              "date": "2026-11-05",
-              "link": "https://heydonworks.com/article/i-am-not-an-accessibility-specialist-hire-me/"
-            },
-            {
-              "title": "The AI Artist Paradox",
-              "date": "2026-09-27",
-              "link": "https://heydonworks.com/article/the-ai-art-paradox/"
-            },
-            {
-              "title": "Leveraging The Super Keyword In Custom Elements",
-              "date": "2025-12-30",
-              "link": "https://heydonworks.com/article/leveraging-the-super-keyword-in-custom-elements/"
-            },
-            {
-              "title": "How To Dynamically Install Custom Elements",
-              "date": "2025-12-29",
-              "link": "https://heydonworks.com/article/dynamically-loading-custom-elements/"
-            }
-          ]
-        },
-        {
           "title": "sunshowers",
           "feedUrl": "https://sunshowers.io/index.xml",
           "items": [
@@ -770,37 +863,6 @@
               "title": "De-Googling",
               "date": "2026-01-16",
               "link": "https://dubroy.com/blog/de-googling/"
-            }
-          ]
-        },
-        {
-          "title": "Luna’s Blog",
-          "feedUrl": "https://moonbase.lgbt/blog/atom.xml",
-          "items": [
-            {
-              "title": "📷 Missed the memo",
-              "date": "2026-11-21",
-              "link": "https://moonbase.lgbt/blog/missed-the-memo/"
-            },
-            {
-              "title": "📷 Some macro photos of my grandfather’s camera",
-              "date": "2026-11-20",
-              "link": "https://moonbase.lgbt/blog/macro-photos-of-grandfathers-camera/"
-            },
-            {
-              "title": "📷 Yellow",
-              "date": "2026-11-19",
-              "link": "https://moonbase.lgbt/blog/yellow/"
-            },
-            {
-              "title": "📷 Duck (noun, verb)",
-              "date": "2026-11-16",
-              "link": "https://moonbase.lgbt/blog/duck-noun-verb/"
-            },
-            {
-              "title": "📷 Hanging out with some pigeons",
-              "date": "2026-10-25",
-              "link": "https://moonbase.lgbt/blog/hanging-out-with-some-pigeons/"
             }
           ]
         },
@@ -1177,37 +1239,6 @@
           ]
         },
         {
-          "title": "Jessitron",
-          "feedUrl": "https://jessitron.com/feed/",
-          "items": [
-            {
-              "title": "Sharing Theories with Agents",
-              "date": "2026-10-14",
-              "link": "https://jessitron.com/2026/10/13/sharing-theories-with-agents/"
-            },
-            {
-              "title": "When individualism worked",
-              "date": "2026-09-10",
-              "link": "https://jessitron.com/2026/09/10/when-individualism-worked/"
-            },
-            {
-              "title": "Who are we Now?",
-              "date": "2026-08-30",
-              "link": "https://jessitron.com/2026/08/30/who-are-we-now/"
-            },
-            {
-              "title": "Symmathesy and AI with Kent Beck",
-              "date": "2026-06-17",
-              "link": "https://jessitron.com/2026/06/17/symmathesy-and-ai-with-kent-beck/"
-            },
-            {
-              "title": "Verum Factum and the Creator’s Confidence",
-              "date": "2026-06-06",
-              "link": "https://jessitron.com/2026/06/06/verum-factum-and-the-creators-confidence/"
-            }
-          ]
-        },
-        {
           "title": "charity.wtf",
           "feedUrl": "https://charity.wtf/feed/",
           "items": [
@@ -1297,37 +1328,6 @@
               "title": "I refuse to play the imitation game",
               "date": "2026-04-15",
               "link": "https://einarwh.no/blog/2026/04/15/i-refuse-to-play-the-imitation-game/"
-            }
-          ]
-        },
-        {
-          "title": "Scattered Thoughts",
-          "feedUrl": "https://www.scattered-thoughts.net/atom.xml",
-          "items": [
-            {
-              "title": "0061: i'm not a cat, artificial adventures, synthetic sagas, anthropic, sponsors",
-              "date": "2026-09-20",
-              "link": "https://www.scattered-thoughts.net/log/0061/"
-            },
-            {
-              "title": "Synthetic sagas",
-              "date": "2026-09-20",
-              "link": "https://www.scattered-thoughts.net/writing/synthetic-sagas/"
-            },
-            {
-              "title": "Artificial adventures",
-              "date": "2026-07-01",
-              "link": "https://www.scattered-thoughts.net/writing/artificial-adventures/"
-            },
-            {
-              "title": "I'm not a cat",
-              "date": "2026-06-24",
-              "link": "https://www.scattered-thoughts.net/writing/im-not-a-cat/"
-            },
-            {
-              "title": "0060: SF",
-              "date": "2026-06-21",
-              "link": "https://www.scattered-thoughts.net/log/0060/"
             }
           ]
         },
@@ -2435,7 +2435,7 @@
       ]
     }
   ],
-  "fetchDate": "2026-12-06T11:21:48.967Z",
+  "fetchDate": "2026-12-07T12:38:41.245Z",
   "errors": [
     "https://cutlefish.substack.com/feed",
     "https://2ality.com/feeds/posts.atom",

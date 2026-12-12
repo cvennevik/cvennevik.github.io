@@ -4,6 +4,94 @@
       "name": "Feeds",
       "feeds": [
         {
+          "title": "dbushell.com (blog)",
+          "feedUrl": "https://dbushell.com/rss.xml",
+          "items": [
+            {
+              "title": "Advent of Code 2026",
+              "date": "2026-12-12",
+              "link": "https://dbushell.com/2026/12/12/advent-of-code-2026/"
+            },
+            {
+              "title": "GTA VI",
+              "date": "2026-12-10",
+              "link": "https://dbushell.com/2026/12/10/gta-vi/"
+            },
+            {
+              "title": "Noscript November challenge",
+              "date": "2026-11-30",
+              "link": "https://dbushell.com/2026/11/30/no-javascript-november-challenge/"
+            },
+            {
+              "title": "The year the web industry gave up",
+              "date": "2026-11-25",
+              "link": "https://dbushell.com/2026/11/25/web-industry/"
+            },
+            {
+              "title": "Ladybird is freakin’ awesome!",
+              "date": "2026-11-24",
+              "link": "https://dbushell.com/2026/11/24/ladybird-is-freakin-awesome/"
+            }
+          ]
+        },
+        {
+          "title": "dbushell.com (notes)",
+          "feedUrl": "https://dbushell.com/notes/rss.xml",
+          "items": [
+            {
+              "date": "2026-12-12",
+              "link": "https://dbushell.com/notes/2026-12-12T13:29Z/"
+            },
+            {
+              "date": "2026-12-11",
+              "link": "https://dbushell.com/notes/2026-12-11T05:44Z/"
+            },
+            {
+              "date": "2026-12-10",
+              "link": "https://dbushell.com/notes/2026-12-10T06:37Z/"
+            },
+            {
+              "date": "2026-12-09",
+              "link": "https://dbushell.com/notes/2026-12-09T10:49Z/"
+            },
+            {
+              "date": "2026-12-08",
+              "link": "https://dbushell.com/notes/2026-12-08T07:06Z/"
+            }
+          ]
+        },
+        {
+          "title": "Jim Nielsen’s Blog",
+          "feedUrl": "https://blog.jim-nielsen.com/feed.xml",
+          "items": [
+            {
+              "title": "re: Infecting",
+              "date": "2026-12-11",
+              "link": "https://blog.jim-nielsen.com/2026/re-infecting/"
+            },
+            {
+              "title": "Becoming",
+              "date": "2026-12-09",
+              "link": "https://blog.jim-nielsen.com/2026/becoming/"
+            },
+            {
+              "title": "Netlitics: Mentions for My Netlify Sites",
+              "date": "2026-12-07",
+              "link": "https://blog.jim-nielsen.com/2026/netlitics/"
+            },
+            {
+              "title": "A(I)rt-Directed Blog Posts",
+              "date": "2026-12-02",
+              "link": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/"
+            },
+            {
+              "title": "Little Blog Updates",
+              "date": "2026-11-30",
+              "link": "https://blog.jim-nielsen.com/2026/lil-blog-updates/"
+            }
+          ]
+        },
+        {
           "title": "Jessitron",
           "feedUrl": "https://jessitron.com/feed/",
           "items": [
@@ -66,59 +154,64 @@
           ]
         },
         {
-          "title": "dbushell.com (notes)",
-          "feedUrl": "https://dbushell.com/notes/rss.xml",
+          "title": "That HTML Blog",
+          "feedUrl": "https://thathtml.blog/feed.xml",
           "items": [
             {
+              "title": "A Reminder of Useful CSS Tricks",
               "date": "2026-12-11",
-              "link": "https://dbushell.com/notes/2026-12-11T05:44Z/"
+              "link": "https://thathtml.blog/2026/12/reminder-of-useful-css-tricks/"
             },
             {
-              "date": "2026-12-10",
-              "link": "https://dbushell.com/notes/2026-12-10T06:37Z/"
+              "title": "Meet Blades, a Worthy Successor to Pico CSS",
+              "date": "2026-12-04",
+              "link": "https://thathtml.blog/2026/12/meet-blades-the-successor-to-pico-css/"
             },
             {
-              "date": "2026-12-09",
-              "link": "https://dbushell.com/notes/2026-12-09T10:49Z/"
+              "title": "So Many Ways to Design Systematize a Component",
+              "date": "2026-08-16",
+              "link": "https://thathtml.blog/2026/08/design-systematize-a-component/"
             },
             {
-              "date": "2026-12-08",
-              "link": "https://dbushell.com/notes/2026-12-08T07:06Z/"
+              "title": "Liquid Glass 2.0 in CSS (Aqua’s Revenge)",
+              "date": "2026-07-30",
+              "link": "https://thathtml.blog/2026/07/liquid-glass-in-css-liquid-aqua/"
             },
             {
-              "date": "2026-12-07",
-              "link": "https://dbushell.com/notes/2026-12-07T07:57Z/"
+              "title": "Cross-Document State Management (An In-Depth Tutorial)",
+              "date": "2026-06-08",
+              "link": "https://thathtml.blog/2026/06/cross-document-state-management/"
             }
           ]
         },
         {
-          "title": "dbushell.com (blog)",
-          "feedUrl": "https://dbushell.com/rss.xml",
+          "title": "Dragan Stepanović",
+          "feedUrl": "https://dragan-stepanovic.github.io/feed.xml",
           "items": [
             {
-              "title": "GTA VI",
-              "date": "2026-12-10",
-              "link": "https://dbushell.com/2026/12/10/gta-vi/"
+              "title": "Whenever I see \"we are shipping hundreds/thousands of PRs in a day/week\"",
+              "date": "2026-12-11",
+              "link": "https://draganstepanovic.com/2026/12/11/failure-demand.html"
             },
             {
-              "title": "Noscript November challenge",
-              "date": "2026-11-30",
-              "link": "https://dbushell.com/2026/11/30/no-javascript-november-challenge/"
+              "title": "A lesson on ToC and LLMs spitting out code faster than you can read it",
+              "date": "2026-11-17",
+              "link": "https://draganstepanovic.com/2026/11/17/to-all-the.html"
             },
             {
-              "title": "The year the web industry gave up",
-              "date": "2026-11-25",
-              "link": "https://dbushell.com/2026/11/25/web-industry/"
+              "title": "If you think the effects of dissolving the team's mental model of the system",
+              "date": "2026-09-27",
+              "link": "https://draganstepanovic.com/2026/09/27/if-you-think-that.html"
             },
             {
-              "title": "Ladybird is freakin’ awesome!",
-              "date": "2026-11-24",
-              "link": "https://dbushell.com/2026/11/24/ladybird-is-freakin-awesome/"
+              "title": "More code per unit of time? More frequent integration",
+              "date": "2026-01-30",
+              "link": "https://draganstepanovic.com/2026/01/30/more-frequent-integration.html"
             },
             {
-              "title": "Where we’re going, we don’t need chatbots",
-              "date": "2026-11-19",
-              "link": "https://dbushell.com/2026/11/19/we-dont-need-chatbots/"
+              "title": "Production doesn't care",
+              "date": "2026-01-24",
+              "link": "https://draganstepanovic.com/2026/01/24/production-does-not-care.html"
             }
           ]
         },
@@ -212,37 +305,6 @@
               "title": "What TLA+ can and can't check",
               "date": "2026-09-30",
               "link": "https://buttondown.com/hillelwayne/archive/what-tla-can-and-cant-check/"
-            }
-          ]
-        },
-        {
-          "title": "Jim Nielsen’s Blog",
-          "feedUrl": "https://blog.jim-nielsen.com/feed.xml",
-          "items": [
-            {
-              "title": "Becoming",
-              "date": "2026-12-09",
-              "link": "https://blog.jim-nielsen.com/2026/becoming/"
-            },
-            {
-              "title": "Netlitics: Mentions for My Netlify Sites",
-              "date": "2026-12-07",
-              "link": "https://blog.jim-nielsen.com/2026/netlitics/"
-            },
-            {
-              "title": "A(I)rt-Directed Blog Posts",
-              "date": "2026-12-02",
-              "link": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/"
-            },
-            {
-              "title": "Little Blog Updates",
-              "date": "2026-11-30",
-              "link": "https://blog.jim-nielsen.com/2026/lil-blog-updates/"
-            },
-            {
-              "title": "Have You Tried Using Your Agent?",
-              "date": "2026-11-25",
-              "link": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/"
             }
           ]
         },
@@ -491,37 +553,6 @@
               "title": "📷 Duck (noun, verb)",
               "date": "2026-11-16",
               "link": "https://moonbase.lgbt/blog/duck-noun-verb/"
-            }
-          ]
-        },
-        {
-          "title": "That HTML Blog",
-          "feedUrl": "https://thathtml.blog/feed.xml",
-          "items": [
-            {
-              "title": "Meet Blades, a Worthy Successor to Pico CSS",
-              "date": "2026-12-04",
-              "link": "https://thathtml.blog/2026/12/meet-blades-the-successor-to-pico-css/"
-            },
-            {
-              "title": "So Many Ways to Design Systematize a Component",
-              "date": "2026-08-16",
-              "link": "https://thathtml.blog/2026/08/design-systematize-a-component/"
-            },
-            {
-              "title": "Liquid Glass 2.0 in CSS (Aqua’s Revenge)",
-              "date": "2026-07-30",
-              "link": "https://thathtml.blog/2026/07/liquid-glass-in-css-liquid-aqua/"
-            },
-            {
-              "title": "Cross-Document State Management (An In-Depth Tutorial)",
-              "date": "2026-06-08",
-              "link": "https://thathtml.blog/2026/06/cross-document-state-management/"
-            },
-            {
-              "title": "Designing an Autogenerated Live Color Scale in CSS",
-              "date": "2026-06-03",
-              "link": "https://thathtml.blog/2026/06/building-a-generated-color-scheme/"
             }
           ]
         },
@@ -991,33 +1022,33 @@
           ]
         },
         {
-          "title": "Dragan Stepanović",
-          "feedUrl": "https://dragan-stepanovic.github.io/feed.xml",
+          "title": "Chocolate Driven Development",
+          "feedUrl": "https://chocolatedrivendevelopment.com/feed.xml",
           "items": [
             {
-              "title": "A lesson on ToC and LLMs spitting out code faster than you can read it",
-              "date": "2026-11-17",
-              "link": "https://draganstepanovic.com/2026/11/17/to-all-the.html"
+              "title": "Rules for when to use AI",
+              "date": "2026-11-20",
+              "link": "https://chocolatedrivendevelopment.com/2026/11/20/ai-rules/"
             },
             {
-              "title": "If you think the effects of dissolving the team's mental model of the system",
-              "date": "2026-09-27",
-              "link": "https://draganstepanovic.com/2026/09/27/if-you-think-that.html"
+              "title": "Workshops that work",
+              "date": "2024-12-04",
+              "link": "https://chocolatedrivendevelopment.com/2024/12/04/workshop-work/"
             },
             {
-              "title": "More code per unit of time? More frequent integration",
-              "date": "2026-01-30",
-              "link": "https://draganstepanovic.com/2026/01/30/more-frequent-integration.html"
+              "title": "Dependency graphs as a design tool",
+              "date": "2024-02-13",
+              "link": "https://chocolatedrivendevelopment.com/2024/02/13/dependency-graphs/"
             },
             {
-              "title": "Production doesn't care",
-              "date": "2026-01-24",
-              "link": "https://draganstepanovic.com/2026/01/24/production-does-not-care.html"
+              "title": "TDD in the context of writing code to be read",
+              "date": "2024-01-18",
+              "link": "https://chocolatedrivendevelopment.com/2024/01/18/tdd-as-a-code-reading-tool/"
             },
             {
-              "title": "Heavy AI machinery and design",
-              "date": "2025-12-14",
-              "link": "https://draganstepanovic.com/2025/12/14/heavy-ai-machinery.html"
+              "title": "Publish first, review later",
+              "date": "2023-11-23",
+              "link": "https://chocolatedrivendevelopment.com/2023/11/23/review/"
             }
           ]
         },
@@ -1146,37 +1177,6 @@
           ]
         },
         {
-          "title": "",
-          "feedUrl": "https://danluu.com/atom.xml",
-          "items": [
-            {
-              "title": "Test/verification technique effectiveness with Astra",
-              "date": "2026-11-02",
-              "link": "https://danluu.com/astra-testing/"
-            },
-            {
-              "title": "“We should be more ambitious with the software we build”",
-              "date": "2026-10-24",
-              "link": "https://danluu.com/ambitious/"
-            },
-            {
-              "title": "There's no point at which turning your brain off will work",
-              "date": "2026-09-18",
-              "link": "https://danluu.com/brain-off/"
-            },
-            {
-              "title": "How well do agents use test/verification techniques?",
-              "date": "2026-09-07",
-              "link": "https://danluu.com/agentic-testing/"
-            },
-            {
-              "title": "Ed Zitron's AI prediction track record",
-              "date": "2026-09-01",
-              "link": "https://danluu.com/zitron/"
-            }
-          ]
-        },
-        {
           "title": "Agile Otter Blog",
           "feedUrl": "http://agileotter.blogspot.com/feeds/posts/default",
           "items": [
@@ -1204,6 +1204,37 @@
               "title": "Spreadsheets",
               "date": "2026-08-26",
               "link": "http://agileotter.blogspot.com/2026/08/spreadsheets.html"
+            }
+          ]
+        },
+        {
+          "title": "",
+          "feedUrl": "https://danluu.com/atom.xml",
+          "items": [
+            {
+              "title": "Test/verification technique effectiveness with Astra",
+              "date": "2026-11-02",
+              "link": "https://danluu.com/astra-testing/"
+            },
+            {
+              "title": "“We should be more ambitious with the software we build”",
+              "date": "2026-10-24",
+              "link": "https://danluu.com/ambitious/"
+            },
+            {
+              "title": "There's no point at which turning your brain off will work",
+              "date": "2026-09-18",
+              "link": "https://danluu.com/brain-off/"
+            },
+            {
+              "title": "How well do agents use test/verification techniques?",
+              "date": "2026-09-07",
+              "link": "https://danluu.com/agentic-testing/"
+            },
+            {
+              "title": "Ed Zitron's AI prediction track record",
+              "date": "2026-09-01",
+              "link": "https://danluu.com/zitron/"
             }
           ]
         },
@@ -2185,37 +2216,6 @@
           ]
         },
         {
-          "title": "Chocolate Driven Development",
-          "feedUrl": "https://chocolatedrivendevelopment.com/feed.xml",
-          "items": [
-            {
-              "title": "Workshops that work",
-              "date": "2024-12-04",
-              "link": "https://chocolatedrivendevelopment.com/2024/12/04/workshop-work/"
-            },
-            {
-              "title": "Dependency graphs as a design tool",
-              "date": "2024-02-13",
-              "link": "https://chocolatedrivendevelopment.com/2024/02/13/dependency-graphs/"
-            },
-            {
-              "title": "TDD in the context of writing code to be read",
-              "date": "2024-01-18",
-              "link": "https://chocolatedrivendevelopment.com/2024/01/18/tdd-as-a-code-reading-tool/"
-            },
-            {
-              "title": "Publish first, review later",
-              "date": "2023-11-23",
-              "link": "https://chocolatedrivendevelopment.com/2023/11/23/review/"
-            },
-            {
-              "title": "Wunderbaum testing",
-              "date": "2023-11-23",
-              "link": "https://chocolatedrivendevelopment.com/2023/11/23/wunderbaum/"
-            }
-          ]
-        },
-        {
           "title": "GeePawHill.org",
           "feedUrl": "https://www.geepawhill.org/feed/",
           "items": [
@@ -2435,7 +2435,7 @@
       ]
     }
   ],
-  "fetchDate": "2026-12-11T18:58:58.750Z",
+  "fetchDate": "2026-12-12T17:42:27.735Z",
   "errors": [
     "https://cutlefish.substack.com/feed",
     "https://2ality.com/feeds/posts.atom",

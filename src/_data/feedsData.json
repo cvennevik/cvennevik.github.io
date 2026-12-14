@@ -4,6 +4,161 @@
       "name": "Feeds",
       "feeds": [
         {
+          "title": "HeydonWorks",
+          "feedUrl": "https://heydonworks.com/feed.xml",
+          "items": [
+            {
+              "title": "The datalist element",
+              "date": "2026-12-14",
+              "link": "https://heydonworks.com/article/the-datalist-element/"
+            },
+            {
+              "title": "The command element",
+              "date": "2026-12-07",
+              "link": "https://heydonworks.com/article/the-command-element/"
+            },
+            {
+              "title": "Hybrid Props For Custom Elements",
+              "date": "2026-11-25",
+              "link": "https://heydonworks.com/article/hybrid-props-for-custom-elements/"
+            },
+            {
+              "title": "I am not a developer or an accessibility specialist. Hire me?",
+              "date": "2026-11-05",
+              "link": "https://heydonworks.com/article/i-am-not-an-accessibility-specialist-hire-me/"
+            },
+            {
+              "title": "The AI Artist Paradox",
+              "date": "2026-09-27",
+              "link": "https://heydonworks.com/article/the-ai-art-paradox/"
+            }
+          ]
+        },
+        {
+          "title": "Jessitron",
+          "feedUrl": "https://jessitron.com/feed/",
+          "items": [
+            {
+              "title": "Flexibility: responsive, or reactive?",
+              "date": "2026-12-14",
+              "link": "https://jessitron.com/2026/12/13/flexibility-responsive-or-reactive/"
+            },
+            {
+              "title": "Hope the voyage is a long one",
+              "date": "2026-12-12",
+              "link": "https://jessitron.com/2026/12/12/hope-the-voyage-is-a-long-one/"
+            },
+            {
+              "title": "Certainty? Overrated.",
+              "date": "2026-12-11",
+              "link": "https://jessitron.com/2026/12/11/certainty-overrated/"
+            },
+            {
+              "title": "Still four of two",
+              "date": "2026-12-10",
+              "link": "https://jessitron.com/2026/12/10/still-four-of-two/"
+            },
+            {
+              "title": "To know is to strive",
+              "date": "2026-12-09",
+              "link": "https://jessitron.com/2026/12/09/to-know-is-to-strive/"
+            }
+          ]
+        },
+        {
+          "title": "Nathan Knowler",
+          "feedUrl": "https://knowler.dev/feed.xml",
+          "items": [
+            {
+              "title": "A lament",
+              "date": "2026-12-14",
+              "link": "https://knowler.dev/blog/a-llment"
+            },
+            {
+              "title": "2027 Interop picks",
+              "date": "2026-12-01",
+              "link": "https://knowler.dev/blog/2027-interop-picks"
+            },
+            {
+              "title": "2026 CSS wishlist",
+              "date": "2026-01-07",
+              "link": "https://knowler.dev/blog/2026-css-wishlist"
+            },
+            {
+              "title": "2025 in music",
+              "date": "2025-12-31",
+              "link": "https://knowler.dev/blog/2025-in-music"
+            },
+            {
+              "title": "Searchable, collapsible sections with hidden=until-found",
+              "date": "2025-09-16",
+              "link": "https://knowler.dev/blog/searchable-collapsible-sections-with-hidden-until-found"
+            }
+          ]
+        },
+        {
+          "title": "Dragan Stepanović",
+          "feedUrl": "https://dragan-stepanovic.github.io/feed.xml",
+          "items": [
+            {
+              "title": "I find it funny",
+              "date": "2026-12-14",
+              "link": "https://draganstepanovic.com/2026/12/14/i-find-it-funny.html"
+            },
+            {
+              "title": "Whenever I see \"we are shipping hundreds/thousands of PRs in a day/week\"",
+              "date": "2026-12-11",
+              "link": "https://draganstepanovic.com/2026/12/11/failure-demand.html"
+            },
+            {
+              "title": "A lesson on ToC and LLMs spitting out code faster than you can read it",
+              "date": "2026-11-17",
+              "link": "https://draganstepanovic.com/2026/11/17/to-all-the.html"
+            },
+            {
+              "title": "If you think the effects of dissolving the team's mental model of the system",
+              "date": "2026-09-27",
+              "link": "https://draganstepanovic.com/2026/09/27/if-you-think-that.html"
+            },
+            {
+              "title": "More code per unit of time? More frequent integration",
+              "date": "2026-01-30",
+              "link": "https://draganstepanovic.com/2026/01/30/more-frequent-integration.html"
+            }
+          ]
+        },
+        {
+          "title": "Jim Nielsen’s Blog",
+          "feedUrl": "https://blog.jim-nielsen.com/feed.xml",
+          "items": [
+            {
+              "title": "Absorbing Friction For Others",
+              "date": "2026-12-13",
+              "link": "https://blog.jim-nielsen.com/2026/absorbing-friction/"
+            },
+            {
+              "title": "re: Infecting",
+              "date": "2026-12-11",
+              "link": "https://blog.jim-nielsen.com/2026/re-infecting/"
+            },
+            {
+              "title": "Becoming",
+              "date": "2026-12-09",
+              "link": "https://blog.jim-nielsen.com/2026/becoming/"
+            },
+            {
+              "title": "Netlitics: Mentions for My Netlify Sites",
+              "date": "2026-12-07",
+              "link": "https://blog.jim-nielsen.com/2026/netlitics/"
+            },
+            {
+              "title": "A(I)rt-Directed Blog Posts",
+              "date": "2026-12-02",
+              "link": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/"
+            }
+          ]
+        },
+        {
           "title": "dbushell.com (blog)",
           "feedUrl": "https://dbushell.com/rss.xml",
           "items": [
@@ -35,37 +190,6 @@
           ]
         },
         {
-          "title": "Jessitron",
-          "feedUrl": "https://jessitron.com/feed/",
-          "items": [
-            {
-              "title": "Hope the voyage is a long one",
-              "date": "2026-12-12",
-              "link": "https://jessitron.com/2026/12/12/hope-the-voyage-is-a-long-one/"
-            },
-            {
-              "title": "Certainty? Overrated.",
-              "date": "2026-12-11",
-              "link": "https://jessitron.com/2026/12/11/certainty-overrated/"
-            },
-            {
-              "title": "Still four of two",
-              "date": "2026-12-10",
-              "link": "https://jessitron.com/2026/12/10/still-four-of-two/"
-            },
-            {
-              "title": "To know is to strive",
-              "date": "2026-12-09",
-              "link": "https://jessitron.com/2026/12/09/to-know-is-to-strive/"
-            },
-            {
-              "title": "We are the medium for World 3",
-              "date": "2026-12-08",
-              "link": "https://jessitron.com/2026/12/08/we-are-the-medium-for-world-3/"
-            }
-          ]
-        },
-        {
           "title": "dbushell.com (notes)",
           "feedUrl": "https://dbushell.com/notes/rss.xml",
           "items": [
@@ -88,37 +212,6 @@
             {
               "date": "2026-12-08",
               "link": "https://dbushell.com/notes/2026-12-08T07:06Z/"
-            }
-          ]
-        },
-        {
-          "title": "Jim Nielsen’s Blog",
-          "feedUrl": "https://blog.jim-nielsen.com/feed.xml",
-          "items": [
-            {
-              "title": "re: Infecting",
-              "date": "2026-12-11",
-              "link": "https://blog.jim-nielsen.com/2026/re-infecting/"
-            },
-            {
-              "title": "Becoming",
-              "date": "2026-12-09",
-              "link": "https://blog.jim-nielsen.com/2026/becoming/"
-            },
-            {
-              "title": "Netlitics: Mentions for My Netlify Sites",
-              "date": "2026-12-07",
-              "link": "https://blog.jim-nielsen.com/2026/netlitics/"
-            },
-            {
-              "title": "A(I)rt-Directed Blog Posts",
-              "date": "2026-12-02",
-              "link": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/"
-            },
-            {
-              "title": "Little Blog Updates",
-              "date": "2026-11-30",
-              "link": "https://blog.jim-nielsen.com/2026/lil-blog-updates/"
             }
           ]
         },
@@ -181,37 +274,6 @@
               "title": "Cross-Document State Management (An In-Depth Tutorial)",
               "date": "2026-06-08",
               "link": "https://thathtml.blog/2026/06/cross-document-state-management/"
-            }
-          ]
-        },
-        {
-          "title": "Dragan Stepanović",
-          "feedUrl": "https://dragan-stepanovic.github.io/feed.xml",
-          "items": [
-            {
-              "title": "Whenever I see \"we are shipping hundreds/thousands of PRs in a day/week\"",
-              "date": "2026-12-11",
-              "link": "https://draganstepanovic.com/2026/12/11/failure-demand.html"
-            },
-            {
-              "title": "A lesson on ToC and LLMs spitting out code faster than you can read it",
-              "date": "2026-11-17",
-              "link": "https://draganstepanovic.com/2026/11/17/to-all-the.html"
-            },
-            {
-              "title": "If you think the effects of dissolving the team's mental model of the system",
-              "date": "2026-09-27",
-              "link": "https://draganstepanovic.com/2026/09/27/if-you-think-that.html"
-            },
-            {
-              "title": "More code per unit of time? More frequent integration",
-              "date": "2026-01-30",
-              "link": "https://draganstepanovic.com/2026/01/30/more-frequent-integration.html"
-            },
-            {
-              "title": "Production doesn't care",
-              "date": "2026-01-24",
-              "link": "https://draganstepanovic.com/2026/01/24/production-does-not-care.html"
             }
           ]
         },
@@ -309,6 +371,37 @@
           ]
         },
         {
+          "title": "Fernando Borretti",
+          "feedUrl": "https://borretti.me/feed.xml",
+          "items": [
+            {
+              "title": "Thought-Terminating Copes",
+              "date": "2026-12-09",
+              "link": "https://borretti.me/article/thought-terminating-copes"
+            },
+            {
+              "title": "Born Against",
+              "date": "2026-12-07",
+              "link": "https://borretti.me/article/born-against"
+            },
+            {
+              "title": "The LessWrong House Style",
+              "date": "2026-12-04",
+              "link": "https://borretti.me/article/the-lesswrong-house-style"
+            },
+            {
+              "title": "Notes on Alignment",
+              "date": "2026-12-01",
+              "link": "https://borretti.me/article/notes-on-alignment"
+            },
+            {
+              "title": "Re: Riemann",
+              "date": "2026-11-21",
+              "link": "https://borretti.me/article/re-riemann"
+            }
+          ]
+        },
+        {
           "title": "Infrequently Noted",
           "feedUrl": "https://infrequently.org/feed/",
           "items": [
@@ -398,68 +491,6 @@
               "title": "Recently",
               "date": "2026-09-01",
               "link": "https://macwright.com/2026/09/01/recently.html"
-            }
-          ]
-        },
-        {
-          "title": "Fernando Borretti",
-          "feedUrl": "https://borretti.me/feed.xml",
-          "items": [
-            {
-              "title": "Thought-Terminating Copes",
-              "date": "2026-12-08",
-              "link": "https://borretti.me/article/thought-terminating-copes"
-            },
-            {
-              "title": "Born Against",
-              "date": "2026-12-06",
-              "link": "https://borretti.me/article/born-against"
-            },
-            {
-              "title": "The LessWrong House Style",
-              "date": "2026-12-03",
-              "link": "https://borretti.me/article/the-lesswrong-house-style"
-            },
-            {
-              "title": "Notes on Alignment",
-              "date": "2026-11-30",
-              "link": "https://borretti.me/article/notes-on-alignment"
-            },
-            {
-              "title": "Re: Riemann",
-              "date": "2026-11-20",
-              "link": "https://borretti.me/article/re-riemann"
-            }
-          ]
-        },
-        {
-          "title": "HeydonWorks",
-          "feedUrl": "https://heydonworks.com/feed.xml",
-          "items": [
-            {
-              "title": "The command element",
-              "date": "2026-12-07",
-              "link": "https://heydonworks.com/article/the-command-element/"
-            },
-            {
-              "title": "Hybrid Props For Custom Elements",
-              "date": "2026-11-25",
-              "link": "https://heydonworks.com/article/hybrid-props-for-custom-elements/"
-            },
-            {
-              "title": "I am not a developer or an accessibility specialist. Hire me?",
-              "date": "2026-11-05",
-              "link": "https://heydonworks.com/article/i-am-not-an-accessibility-specialist-hire-me/"
-            },
-            {
-              "title": "The AI Artist Paradox",
-              "date": "2026-09-27",
-              "link": "https://heydonworks.com/article/the-ai-art-paradox/"
-            },
-            {
-              "title": "Leveraging The Super Keyword In Custom Elements",
-              "date": "2025-12-30",
-              "link": "https://heydonworks.com/article/leveraging-the-super-keyword-in-custom-elements/"
             }
           ]
         },
@@ -646,37 +677,6 @@
               "title": "A proposal for new Netflix content rating icons",
               "date": "2026-08-25",
               "link": "https://ericwbailey.website/published/a-proposal-for-new-netflix-content-rating-icons/"
-            }
-          ]
-        },
-        {
-          "title": "Nathan Knowler",
-          "feedUrl": "https://knowler.dev/feed.xml",
-          "items": [
-            {
-              "title": "2027 Interop picks",
-              "date": "2026-12-01",
-              "link": "https://knowler.dev/blog/2027-interop-picks"
-            },
-            {
-              "title": "2026 CSS wishlist",
-              "date": "2026-01-07",
-              "link": "https://knowler.dev/blog/2026-css-wishlist"
-            },
-            {
-              "title": "2025 in music",
-              "date": "2025-12-31",
-              "link": "https://knowler.dev/blog/2025-in-music"
-            },
-            {
-              "title": "Searchable, collapsible sections with hidden=until-found",
-              "date": "2025-09-16",
-              "link": "https://knowler.dev/blog/searchable-collapsible-sections-with-hidden-until-found"
-            },
-            {
-              "title": "An intro to manual slot assignment",
-              "date": "2025-09-03",
-              "link": "https://knowler.dev/blog/an-intro-to-manual-slot-assignment"
             }
           ]
         },
@@ -2435,7 +2435,7 @@
       ]
     }
   ],
-  "fetchDate": "2026-12-13T16:59:26.617Z",
+  "fetchDate": "2026-12-14T18:28:54.105Z",
   "errors": [
     "https://cutlefish.substack.com/feed",
     "https://2ality.com/feeds/posts.atom",

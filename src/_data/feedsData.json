@@ -4,9 +4,76 @@
       "name": "Feeds",
       "feeds": [
         {
+          "title": "Go Make Things",
+          "feedUrl": "https://gomakethings.com/feed/index.xml",
+          "items": [
+            {
+              "title": "Songs of 2026",
+              "date": "2026-12-21",
+              "link": "https://gomakethings.com/articles/songs-of-2026/"
+            },
+            {
+              "title": "AuDHD Honesty",
+              "date": "2026-12-19",
+              "link": "https://gomakethings.com/articles/audhd-honesty/"
+            },
+            {
+              "title": "The Joy of Mending",
+              "date": "2026-12-18",
+              "link": "https://gomakethings.com/articles/the-joy-of-mending/"
+            },
+            {
+              "title": "Surrounded by Resources",
+              "date": "2026-12-14",
+              "link": "https://gomakethings.com/articles/surrounded-by-resources/"
+            },
+            {
+              "title": "Show them the lie",
+              "date": "2026-11-29",
+              "link": "https://gomakethings.com/articles/show-them-the-lie/"
+            }
+          ]
+        },
+        {
+          "title": "Jim Nielsen’s Blog",
+          "feedUrl": "https://blog.jim-nielsen.com/feed.xml",
+          "items": [
+            {
+              "title": "A Link To Links About Links",
+              "date": "2026-12-21",
+              "link": "https://blog.jim-nielsen.com/2026/links-links-links/"
+            },
+            {
+              "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
+              "date": "2026-12-17",
+              "link": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/"
+            },
+            {
+              "title": "re: Motivated Explanations",
+              "date": "2026-12-15",
+              "link": "https://blog.jim-nielsen.com/2026/motivated-explanations/"
+            },
+            {
+              "title": "Absorbing Friction For Others",
+              "date": "2026-12-13",
+              "link": "https://blog.jim-nielsen.com/2026/absorbing-friction/"
+            },
+            {
+              "title": "re: Infecting",
+              "date": "2026-12-11",
+              "link": "https://blog.jim-nielsen.com/2026/re-infecting/"
+            }
+          ]
+        },
+        {
           "title": "Jessitron",
           "feedUrl": "https://jessitron.com/feed/",
           "items": [
+            {
+              "title": "Frenetic standstill",
+              "date": "2026-12-21",
+              "link": "https://jessitron.com/2026/12/21/frenetic-standstill/"
+            },
             {
               "title": "Thinking used to be play",
               "date": "2026-12-21",
@@ -26,11 +93,6 @@
               "title": "Ideas that distract us from caring",
               "date": "2026-12-17",
               "link": "https://jessitron.com/2026/12/17/ideas-that-distract-us-from-caring/"
-            },
-            {
-              "title": "The burden is on the editor",
-              "date": "2026-12-16",
-              "link": "https://jessitron.com/2026/12/16/the-burden-is-on-the-editor/"
             }
           ]
         },
@@ -190,37 +252,6 @@
           ]
         },
         {
-          "title": "Go Make Things",
-          "feedUrl": "https://gomakethings.com/feed/index.xml",
-          "items": [
-            {
-              "title": "AuDHD Honesty",
-              "date": "2026-12-19",
-              "link": "https://gomakethings.com/articles/audhd-honesty/"
-            },
-            {
-              "title": "The Joy of Mending",
-              "date": "2026-12-18",
-              "link": "https://gomakethings.com/articles/the-joy-of-mending/"
-            },
-            {
-              "title": "Surrounded by Resources",
-              "date": "2026-12-14",
-              "link": "https://gomakethings.com/articles/surrounded-by-resources/"
-            },
-            {
-              "title": "Show them the lie",
-              "date": "2026-11-29",
-              "link": "https://gomakethings.com/articles/show-them-the-lie/"
-            },
-            {
-              "title": "Gardening updates for November 2026",
-              "date": "2026-11-20",
-              "link": "https://gomakethings.com/articles/gardening-updates-for-november-2026/"
-            }
-          ]
-        },
-        {
           "title": "Pablo's logbook",
           "feedUrl": "https://blog.codemanship.dev/rss.xml",
           "items": [
@@ -372,37 +403,6 @@
               "title": "Home Brew at the Hollywood Avondale",
               "date": "2026-12-15",
               "link": "https://flamedfury.com/posts/home-brew-at-the-hollywood-avondale/"
-            }
-          ]
-        },
-        {
-          "title": "Jim Nielsen’s Blog",
-          "feedUrl": "https://blog.jim-nielsen.com/feed.xml",
-          "items": [
-            {
-              "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
-              "date": "2026-12-17",
-              "link": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/"
-            },
-            {
-              "title": "re: Motivated Explanations",
-              "date": "2026-12-15",
-              "link": "https://blog.jim-nielsen.com/2026/motivated-explanations/"
-            },
-            {
-              "title": "Absorbing Friction For Others",
-              "date": "2026-12-13",
-              "link": "https://blog.jim-nielsen.com/2026/absorbing-friction/"
-            },
-            {
-              "title": "re: Infecting",
-              "date": "2026-12-11",
-              "link": "https://blog.jim-nielsen.com/2026/re-infecting/"
-            },
-            {
-              "title": "Becoming",
-              "date": "2026-12-09",
-              "link": "https://blog.jim-nielsen.com/2026/becoming/"
             }
           ]
         },
@@ -960,37 +960,6 @@
           ]
         },
         {
-          "title": "Kodemaker sin blogg",
-          "feedUrl": "https://www.kodemaker.no/atom.xml",
-          "items": [
-            {
-              "title": "LGTM, men har du testet det?",
-              "date": "2026-11-25",
-              "link": "https://www.kodemaker.no/blogg/2026-11-26-pr-previews/"
-            },
-            {
-              "title": "Jeg testet verktøyet som skal krympe AI-regningen",
-              "date": "2026-08-19",
-              "link": "https://www.kodemaker.no/blogg/2026-08-19-verktoyet-som-skal-krympe-ai-regningen/"
-            },
-            {
-              "title": "Min nye produktsjef er en lærende agent",
-              "date": "2026-07-27",
-              "link": "https://www.kodemaker.no/blogg/2026-07-27-min-nye-produktsjef/"
-            },
-            {
-              "title": "Da 3D-printeren møtte Claude",
-              "date": "2026-05-12",
-              "link": "https://www.kodemaker.no/blogg/2026-05-12-3d-printeren-moter-claude-code/"
-            },
-            {
-              "title": "FFSBS - Flinke Folk Som Bryr Seg",
-              "date": "2026-03-11",
-              "link": "https://www.kodemaker.no/blogg/2026-03-11-ffsbs/"
-            }
-          ]
-        },
-        {
           "title": "sunshowers",
           "feedUrl": "https://sunshowers.io/index.xml",
           "items": [
@@ -1018,6 +987,37 @@
               "title": "More on Anthropic's Scion ripping off Mononoke",
               "date": "2026-10-15",
               "link": "https://sunshowers.io/posts/anthropic-mononoke-2/"
+            }
+          ]
+        },
+        {
+          "title": "Kodemaker sin blogg",
+          "feedUrl": "https://www.kodemaker.no/atom.xml",
+          "items": [
+            {
+              "title": "LGTM, men har du testet det?",
+              "date": "2026-11-25",
+              "link": "https://www.kodemaker.no/blogg/2026-11-26-pr-previews/"
+            },
+            {
+              "title": "Jeg testet verktøyet som skal krympe AI-regningen",
+              "date": "2026-08-19",
+              "link": "https://www.kodemaker.no/blogg/2026-08-19-verktoyet-som-skal-krympe-ai-regningen/"
+            },
+            {
+              "title": "Min nye produktsjef er en lærende agent",
+              "date": "2026-07-27",
+              "link": "https://www.kodemaker.no/blogg/2026-07-27-min-nye-produktsjef/"
+            },
+            {
+              "title": "Da 3D-printeren møtte Claude",
+              "date": "2026-05-12",
+              "link": "https://www.kodemaker.no/blogg/2026-05-12-3d-printeren-moter-claude-code/"
+            },
+            {
+              "title": "FFSBS - Flinke Folk Som Bryr Seg",
+              "date": "2026-03-11",
+              "link": "https://www.kodemaker.no/blogg/2026-03-11-ffsbs/"
             }
           ]
         },
@@ -2435,7 +2435,7 @@
       ]
     }
   ],
-  "fetchDate": "2026-12-21T10:02:45.446Z",
+  "fetchDate": "2026-12-22T09:49:04.813Z",
   "errors": [
     "https://cutlefish.substack.com/feed",
     "https://2ality.com/feeds/posts.atom",

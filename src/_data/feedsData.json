@@ -4,6 +4,37 @@
       "name": "Feeds",
       "feeds": [
         {
+          "title": "Jim Nielsen’s Blog",
+          "feedUrl": "https://blog.jim-nielsen.com/feed.xml",
+          "items": [
+            {
+              "title": "Building an Understanding Before Building",
+              "date": "2027-01-01",
+              "link": "https://blog.jim-nielsen.com/2027/building-an-understanding/"
+            },
+            {
+              "title": "LLM vs. MP3 Player",
+              "date": "2026-12-30",
+              "link": "https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/"
+            },
+            {
+              "title": "Making Things vs. Saying Things ",
+              "date": "2026-12-27",
+              "link": "https://blog.jim-nielsen.com/2026/making-vs-saying/"
+            },
+            {
+              "title": "A Link To Links About Links",
+              "date": "2026-12-21",
+              "link": "https://blog.jim-nielsen.com/2026/links-links-links/"
+            },
+            {
+              "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
+              "date": "2026-12-17",
+              "link": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/"
+            }
+          ]
+        },
+        {
           "title": "Fernando Borretti",
           "feedUrl": "https://borretti.me/feed.xml",
           "items": [
@@ -155,37 +186,6 @@
               "title": "Look for what's true",
               "date": "2026-01-28",
               "link": "https://dubroy.com/blog/look-for-whats-true/"
-            }
-          ]
-        },
-        {
-          "title": "Jim Nielsen’s Blog",
-          "feedUrl": "https://blog.jim-nielsen.com/feed.xml",
-          "items": [
-            {
-              "title": "LLM vs. MP3 Player",
-              "date": "2026-12-30",
-              "link": "https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/"
-            },
-            {
-              "title": "Making Things vs. Saying Things ",
-              "date": "2026-12-27",
-              "link": "https://blog.jim-nielsen.com/2026/making-vs-saying/"
-            },
-            {
-              "title": "A Link To Links About Links",
-              "date": "2026-12-21",
-              "link": "https://blog.jim-nielsen.com/2026/links-links-links/"
-            },
-            {
-              "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
-              "date": "2026-12-17",
-              "link": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/"
-            },
-            {
-              "title": "re: Motivated Explanations",
-              "date": "2026-12-15",
-              "link": "https://blog.jim-nielsen.com/2026/motivated-explanations/"
             }
           ]
         },
@@ -438,37 +438,6 @@
           ]
         },
         {
-          "title": "Go Make Things",
-          "feedUrl": "https://gomakethings.com/feed/index.xml",
-          "items": [
-            {
-              "title": "How will you pay for that?",
-              "date": "2026-12-22",
-              "link": "https://gomakethings.com/articles/how-will-you-pay-for-that/"
-            },
-            {
-              "title": "The craft that we lost",
-              "date": "2026-12-22",
-              "link": "https://gomakethings.com/articles/the-craft-that-we-lost/"
-            },
-            {
-              "title": "Songs of 2026",
-              "date": "2026-12-21",
-              "link": "https://gomakethings.com/articles/songs-of-2026/"
-            },
-            {
-              "title": "AuDHD Honesty",
-              "date": "2026-12-19",
-              "link": "https://gomakethings.com/articles/audhd-honesty/"
-            },
-            {
-              "title": "The Joy of Mending",
-              "date": "2026-12-18",
-              "link": "https://gomakethings.com/articles/the-joy-of-mending/"
-            }
-          ]
-        },
-        {
           "title": "Robin Rendle",
           "feedUrl": "https://robinrendle.com/feed.xml",
           "items": [
@@ -496,6 +465,37 @@
               "title": "Cybernetics and Ghosts",
               "date": "2026-08-23",
               "link": "https://robinrendle.com/notes/cybernetics-and-ghosts/"
+            }
+          ]
+        },
+        {
+          "title": "Go Make Things",
+          "feedUrl": "https://gomakethings.com/feed/index.xml",
+          "items": [
+            {
+              "title": "How will you pay for that?",
+              "date": "2026-12-22",
+              "link": "https://gomakethings.com/articles/how-will-you-pay-for-that/"
+            },
+            {
+              "title": "The craft that we lost",
+              "date": "2026-12-22",
+              "link": "https://gomakethings.com/articles/the-craft-that-we-lost/"
+            },
+            {
+              "title": "Songs of 2026",
+              "date": "2026-12-21",
+              "link": "https://gomakethings.com/articles/songs-of-2026/"
+            },
+            {
+              "title": "AuDHD Honesty",
+              "date": "2026-12-19",
+              "link": "https://gomakethings.com/articles/audhd-honesty/"
+            },
+            {
+              "title": "The Joy of Mending",
+              "date": "2026-12-18",
+              "link": "https://gomakethings.com/articles/the-joy-of-mending/"
             }
           ]
         },
@@ -836,37 +836,6 @@
           ]
         },
         {
-          "title": "No Boilerplate",
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUMwY9iS8oMyWDYIe6_RmoA",
-          "items": [
-            {
-              "title": "It's Not Wasted Data",
-              "date": "2026-12-15",
-              "link": "https://www.youtube.com/watch?v=pqiZhn0zp0c"
-            },
-            {
-              "title": "The 0rwx Framework",
-              "date": "2026-11-07",
-              "link": "https://www.youtube.com/watch?v=E6-1u_savRs"
-            },
-            {
-              "title": "Obsidian For Learning Part III: Projects",
-              "date": "2026-10-08",
-              "link": "https://www.youtube.com/watch?v=VUGH0DMUesA"
-            },
-            {
-              "title": "My 2026 Rust Toolkit",
-              "date": "2026-08-25",
-              "link": "https://www.youtube.com/watch?v=jlWnoRsGJNQ"
-            },
-            {
-              "title": "Rust: Don't Panic",
-              "date": "2026-07-31",
-              "link": "https://www.youtube.com/watch?v=usRlRCNIOG0"
-            }
-          ]
-        },
-        {
           "title": "Eric Bailey",
           "feedUrl": "https://ericwbailey.website/feed/feed.xml",
           "items": [
@@ -894,6 +863,37 @@
               "title": "CSS-Tricks could be a co-op",
               "date": "2026-09-18",
               "link": "https://ericwbailey.website/published/css-tricks-could-be-a-co-op/"
+            }
+          ]
+        },
+        {
+          "title": "No Boilerplate",
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUMwY9iS8oMyWDYIe6_RmoA",
+          "items": [
+            {
+              "title": "It's Not Wasted Data",
+              "date": "2026-12-15",
+              "link": "https://www.youtube.com/watch?v=pqiZhn0zp0c"
+            },
+            {
+              "title": "The 0rwx Framework",
+              "date": "2026-11-07",
+              "link": "https://www.youtube.com/watch?v=E6-1u_savRs"
+            },
+            {
+              "title": "Obsidian For Learning Part III: Projects",
+              "date": "2026-10-08",
+              "link": "https://www.youtube.com/watch?v=VUGH0DMUesA"
+            },
+            {
+              "title": "My 2026 Rust Toolkit",
+              "date": "2026-08-25",
+              "link": "https://www.youtube.com/watch?v=jlWnoRsGJNQ"
+            },
+            {
+              "title": "Rust: Don't Panic",
+              "date": "2026-07-31",
+              "link": "https://www.youtube.com/watch?v=usRlRCNIOG0"
             }
           ]
         },
@@ -1297,6 +1297,37 @@
               "title": "Publish first, review later",
               "date": "2023-11-23",
               "link": "https://chocolatedrivendevelopment.com/2023/11/23/review/"
+            }
+          ]
+        },
+        {
+          "title": "Marvin Hagemeister",
+          "feedUrl": "https://marvinh.dev/feed.xml",
+          "items": [
+            {
+              "title": "Building a bike computer from scratch",
+              "date": "2026-11-10",
+              "link": "https://marvinh.dev/blog/bike-computer/"
+            },
+            {
+              "title": "Speeding up the JavaScript ecosystem - oxlint and oxfmt",
+              "date": "2026-05-17",
+              "link": "https://marvinh.dev/blog/speeding-up-javascript-ecosystem-part-13/"
+            },
+            {
+              "title": "DDoS'ing the human brain",
+              "date": "2026-04-03",
+              "link": "https://marvinh.dev/blog/ddosing-the-human-brain/"
+            },
+            {
+              "title": "Signals vs Query-Based Compilers",
+              "date": "2026-01-04",
+              "link": "https://marvinh.dev/blog/signals-vs-query-based-compilers/"
+            },
+            {
+              "title": "Building From First Principles",
+              "date": "2025-10-28",
+              "link": "https://marvinh.dev/blog/building-from-first-principles/"
             }
           ]
         },
@@ -2404,14 +2435,13 @@
       ]
     }
   ],
-  "fetchDate": "2027-01-01T10:40:15.970Z",
+  "fetchDate": "2027-01-02T09:52:42.850Z",
   "errors": [
     "https://cutlefish.substack.com/feed",
     "https://2ality.com/feeds/posts.atom",
     "https://angryweasel.substack.com/feed",
     "https://mikegrindle.com/feed.xml",
     "https://anniemueller.com/posts_feed",
-    "https://fynn.be/feed.xml",
-    "https://marvinh.dev/feed.xml"
+    "https://fynn.be/feed.xml"
   ]
 }
